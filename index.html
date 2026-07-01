@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>適合証明書の電子申告（eFiling）に関する CPSC ガイダンスおよび HTS リスト</title>
+<style>
+  :root {
+    --navy: #17405f;
+    --navy-dark: #0f2c42;
+    --accent: #2f7cb0;
+    --border: #cfd9e0;
+    --bg: #f5f7f9;
+    --row-hover: #eaf3fa;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", Meiryo, -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: #1c2b36;
+    line-height: 1.8;
+  }
+  header {
+    background: linear-gradient(135deg, var(--navy), var(--navy-dark));
+    color: #fff;
+    padding: 2.2rem 1.2rem 1.8rem;
+    text-align: center;
+  }
+  header h1 {
+    margin: 0 0 0.4rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+  header .subtitle-en {
+    font-size: 0.95rem;
+    color: #d7e6f0;
+    margin: 0.2rem 0;
+  }
+  header .date {
+    font-size: 0.9rem;
+    color: #b9d0e0;
+    margin-top: 0.6rem;
+  }
+  main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1.2rem 1rem 3rem;
+  }
+  .intro {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.2rem 1.4rem;
+    margin: 1.4rem 0;
+  }
+  .intro p {
+    margin: 0 0 1rem;
+    font-size: 0.98rem;
+  }
+  .intro p:last-child { margin-bottom: 0; }
+  .toc {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.2rem 1.4rem;
+    margin: 1.4rem 0 2rem;
+  }
+  .toc h2 {
+    margin-top: 0;
+    font-size: 1.05rem;
+    color: var(--navy);
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 0.4rem;
+  }
+  .toc ul {
+    columns: 2;
+    -webkit-columns: 2;
+    column-gap: 1.5rem;
+    list-style: none;
+    padding: 0;
+    margin: 0.6rem 0 0;
+  }
+  .toc li {
+    break-inside: avoid;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+  }
+  .toc a {
+    color: #1c2b36;
+    text-decoration: none;
+  }
+  .toc a:hover { color: var(--accent); text-decoration: underline; }
+  .toc-count {
+    color: #6b7d89;
+    font-size: 0.82rem;
+    margin-left: 0.3rem;
+  }
+  .toc-total {
+    margin-top: 0.9rem;
+    padding-top: 0.7rem;
+    border-top: 1px dashed var(--border);
+    font-weight: 700;
+    color: var(--navy);
+    font-size: 0.95rem;
+    columns: 1;
+  }
+  .category {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.2rem 1.4rem 1.4rem;
+    margin: 1.4rem 0;
+    scroll-margin-top: 1rem;
+  }
+  .category h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.15rem;
+    color: var(--navy);
+  }
+  .category h2 .en {
+    font-size: 0.85rem;
+    color: #5c7182;
+    font-weight: 400;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.2rem;
+    font-size: 0.85rem;
+    color: #46586a;
+    margin-bottom: 0.8rem;
+  }
+  .meta .chapter, .meta .count {
+    background: #eef3f7;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 0.15rem 0.6rem;
+  }
+  .meta .count { color: var(--navy); font-weight: 700; }
+  .table-wrap {
+    overflow-x: auto;
+  }
+  table.code-table {
+    border-collapse: collapse;
+    width: 100%;
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    font-size: 0.92rem;
+  }
+  table.code-table td.code-cell {
+    border: 1px solid var(--border);
+    padding: 0.4rem 0.7rem;
+    white-space: nowrap;
+    background: #fafcfd;
+  }
+  table.code-table tr:hover td.code-cell {
+    background: var(--row-hover);
+  }
+  footer {
+    max-width: 960px;
+    margin: 0 auto 2rem;
+    padding: 1rem 1.2rem;
+    font-size: 0.82rem;
+    color: #5c7182;
+    border-top: 1px solid var(--border);
+  }
+  a.back-to-top {
+    display: inline-block;
+    margin-top: 0.6rem;
+    font-size: 0.8rem;
+    color: var(--accent);
+    text-decoration: none;
+  }
+  @media (max-width: 600px) {
+    header h1 { font-size: 1.2rem; }
+    .toc ul { columns: 1; }
+    table.code-table { font-size: 0.82rem; }
+    table.code-table td.code-cell { padding: 0.35rem 0.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<header id="top">
+  <h1>適合証明書の電子申告（eFiling）に関する CPSC ガイダンスおよび HTS リスト</h1>
+  <p class="subtitle-en">CPSC Guidance and HTS List for the Electronic Filing (eFiling) of Certificates of Compliance</p>
+  <p class="date">2026年4月（APRIL 2026）</p>
+</header>
+
+<main>
+  <div class="intro">
+    <p>以下のガイダンスとリストは、貿易関係者、すなわち輸入業者および通関業者が、CPSC の eFiling（電子申告）要件を遵守できるよう支援することを目的として提供されています。</p>
+    <p>以下は、CPSC が「強制基準（mandatory standard）の対象となる製品を含む可能性が高い」または「その他の理由で高リスクと見なされる」と判断した、約600件の HTS（統一関税率表 / Harmonized Tariff Schedule）コードのリストです。ただし、これは電子証明書（electronic certificate）が必要となり得るすべての HTS コードを網羅しているわけではない点にご注意ください。</p>
+    <p>輸入業者は、必要な場合には常に証明書を電子申告する責任を負います。以下のリストは、CPSC と CBP（税関・国境警備局）が連携して特定の HTS コードにフラグを立てる場合、あるいは任意の「対象外（disclaim）」メッセージを申告できる場合（これは CPSC のシステム上で輸入業者のリスクスコアに有利に働く可能性があります）を、貿易関係者が理解する助けとなることを目的としています。</p>
+    <p>また、貿易関係者は CPSC の「1USG Messaging」ガイダンスも確認することが推奨されます。電子申告された証明書（CPSC PGA Message Set）を伴う輸入申告はすべて、1USG Messaging プロセスの対象となるためです。証明（したがって eFiling）が必要と見込まれる製品以外にも、証明の対象ではないものの申告が 1USG Messaging プロセスの対象となる製品がいくつか存在します。それらの製品カテゴリーについては、メッセージングガイダンス文書を参照してください。</p>
+  </div>
+
+  <div class="toc">
+    <h2>製品カテゴリー一覧（Product Categories）</h2>
+    <ul>
+<li><a href="#cat1">全地形対応車（ATV）（All-Terrain Vehicles (ATVs)）<span class="toc-count">4件</span></a></li>
+<li><a href="#cat2">自転車用ヘルメット（Bicycle Helmets）<span class="toc-count">4件</span></a></li>
+<li><a href="#cat3">自転車（Bicycles）<span class="toc-count">8件</span></a></li>
+<li><a href="#cat4">ボタン電池・コイン電池（Button Cell &amp; Coin Batteries）<span class="toc-count">5件</span></a></li>
+<li><a href="#cat5">CB無線用アンテナ（CB Antennae）<span class="toc-count">1件</span></a></li>
+<li><a href="#cat6">カーペット・ラグ（Carpets and Rugs）<span class="toc-count">28件</span></a></li>
+<li><a href="#cat7">ベビーカー・乳母車（Carriages and Strollers）<span class="toc-count">1件</span></a></li>
+<li><a href="#cat8">子供用椅子（Child Chairs）<span class="toc-count">37件</span></a></li>
+<li><a href="#cat9">使い捨てライター・多目的ライター（Cigarette &amp; Multipurpose Lighters）<span class="toc-count">8件</span></a></li>
+<li><a href="#cat10">衣類（Clothing）<span class="toc-count">406件</span></a></li>
+<li><a href="#cat11">石膏ボード（ドライウォール）（Drywall）<span class="toc-count">1件</span></a></li>
+<li><a href="#cat12">花火（Fireworks）<span class="toc-count">2件</span></a></li>
+<li><a href="#cat13">安全ゲート・囲い（ベビーゲート等）（Gates and Enclosures）<span class="toc-count">4件</span></a></li>
+<li><a href="#cat14">模造ジュエリー（アクセサリー）（Imitation Jewelry）<span class="toc-count">11件</span></a></li>
+<li><a href="#cat15">乳児用睡眠製品（Infant Sleep Products）<span class="toc-count">8件</span></a></li>
+<li><a href="#cat16">芝刈り機（Lawn Mowers）<span class="toc-count">3件</span></a></li>
+<li><a href="#cat17">ブックマッチ（マッチ）（Matchbooks）<span class="toc-count">2件</span></a></li>
+<li><a href="#cat18">マットレス（Mattresses）<span class="toc-count">13件</span></a></li>
+<li><a href="#cat19">その他の子供用家具（Other Children's Furniture）<span class="toc-count">18件</span></a></li>
+<li><a href="#cat20">おしゃぶり（Pacifiers）<span class="toc-count">1件</span></a></li>
+<li><a href="#cat21">毒物防止包装（チャイルドレジスタント包装）（Poison Prevention Packaging）<span class="toc-count">6件</span></a></li>
+<li><a href="#cat22">靴（Shoes）<span class="toc-count">9件</span></a></li>
+<li><a href="#cat23">玩具（Toys）<span class="toc-count">13件</span></a></li>
+    </ul>
+    <div class="toc-total">総コード数（TOTAL）: 593件 ／ カテゴリー数: 23</div>
+  </div>
+
+
+    <section class="category" id="cat1">
+      <h2>全地形対応車（ATV）<span class="en">（All-Terrain Vehicles (ATVs)）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 87</span>
+        <span class="count">コード数: 4件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">8703210110</td><td class="code-cell">8703210130</td><td class="code-cell">8703800020</td><td class="code-cell">8703800045</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="category" id="cat2">
+      <h2>自転車用ヘルメット<span class="en">（Bicycle Helmets）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 65</span>
+        <span class="count">コード数: 4件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">6506103045</td><td class="code-cell">6506103075</td><td class="code-cell">6506106045</td><td class="code-cell">6506106075</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="category" id="cat3">
+      <h2>自転車<span class="en">（Bicycles）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 87</span>
+        <span class="count">コード数: 8件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">8712001510</td><td class="code-cell">8712001520</td><td class="code-cell">8712001550</td><td class="code-cell">8712002500</td></tr>
+<tr><td class="code-cell">8712003500</td><td class="code-cell">8712004400</td><td class="code-cell">8712004800</td><td class="code-cell">8712005000</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="category" id="cat4">
+      <h2>ボタン電池・コイン電池<span class="en">（Button Cell &amp; Coin Batteries）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 85</span>
+        <span class="count">コード数: 5件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">8506100010</td><td class="code-cell">8506401010</td><td class="code-cell">8506500010</td><td class="code-cell">8506600010</td></tr>
+<tr><td class="code-cell">8506800010</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="category" id="cat5">
+      <h2>CB無線用アンテナ<span class="en">（CB Antennae）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 85</span>
+        <span class="count">コード数: 1件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">8529104040</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="category" id="cat6">
+      <h2>カーペット・ラグ<span class="en">（Carpets and Rugs）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 57</span>
+        <span class="count">コード数: 28件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">5705002015</td><td class="code-cell">5705002020</td><td class="code-cell">5705002030</td><td class="code-cell">5705002090</td></tr>
+<tr><td class="code-cell">5704900110</td><td class="code-cell">5704900190</td><td class="code-cell">5705001000</td><td class="code-cell">5705002005</td></tr>
+<tr><td class="code-cell">5704100010</td><td class="code-cell">5704100090</td><td class="code-cell">5704200010</td><td class="code-cell">5704200090</td></tr>
+<tr><td class="code-cell">5703391000</td><td class="code-cell">5703392030</td><td class="code-cell">5703392090</td><td class="code-cell">5703900000</td></tr>
+<tr><td class="code-cell">5703108000</td><td class="code-cell">5703291000</td><td class="code-cell">5703292010</td><td class="code-cell">5703292090</td></tr>
+<tr><td class="code-cell">5701101600</td><td class="code-cell">5701109000</td><td class="code-cell">5701901020</td><td class="code-cell">5701901030</td></tr>
+<tr><td class="code-cell">5701901090</td><td class="code-cell">5701902020</td><td class="code-cell">5701902030</td><td class="code-cell">5701902090</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="category" id="cat7">
+      <h2>ベビーカー・乳母車<span class="en">（Carriages and Strollers）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 87</span>
+        <span class="count">コード数: 1件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">8715000020</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="category" id="cat8">
+      <h2>子供用椅子<span class="en">（Child Chairs）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 94</span>
+        <span class="count">コード数: 37件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">9401804001</td><td class="code-cell">9401804004</td><td class="code-cell">9401804006</td><td class="code-cell">9401804015</td></tr>
+<tr><td class="code-cell">9401614001</td><td class="code-cell">9401616001</td><td class="code-cell">9401616005</td><td class="code-cell">9401696001</td></tr>
+<tr><td class="code-cell">9401698001</td><td class="code-cell">9401698005</td><td class="code-cell">9401710001</td><td class="code-cell">9401710005</td></tr>
+<tr><td class="code-cell">9401710006</td><td class="code-cell">9401710007</td><td class="code-cell">9401710008</td><td class="code-cell">9401710011</td></tr>
+<tr><td class="code-cell">9401710031</td><td class="code-cell">9401790001</td><td class="code-cell">9401790002</td><td class="code-cell">9401790003</td></tr>
+<tr><td class="code-cell">9401804026</td><td class="code-cell">9401804035</td><td class="code-cell">9401804046</td><td class="code-cell">9401806024</td></tr>
+<tr><td class="code-cell">9401806025</td><td class="code-cell">9401790004</td><td class="code-cell">9401790006</td><td class="code-cell">9401790011</td></tr>
+<tr><td class="code-cell">9401790015</td><td class="code-cell">9401802031</td><td class="code-cell">9401802011</td><td class="code-cell">9401802005</td></tr>
+<tr><td class="code-cell">9401790025</td><td class="code-cell">9401790035</td><td class="code-cell">9401790046</td><td class="code-cell">9401790050</td></tr>
+<tr><td class="code-cell">9401802001</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="category" id="cat9">
+      <h2>使い捨てライター・多目的ライター<span class="en">（Cigarette &amp; Multipurpose Lighters）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 96</span>
+        <span class="count">コード数: 8件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">9613100000</td><td class="code-cell">9613200000</td><td class="code-cell">9613801040</td><td class="code-cell">9613801080</td></tr>
+<tr><td class="code-cell">9613802010</td><td class="code-cell">9613802090</td><td class="code-cell">9613806000</td><td class="code-cell">9613808000</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="category" id="cat10">
+      <h2>衣類<span class="en">（Clothing）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 61, 62, 65</span>
+        <span class="count">コード数: 406件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">6203412520</td><td class="code-cell">6204434020</td><td class="code-cell">6205202061</td><td class="code-cell">6211329025</td></tr>
+<tr><td class="code-cell">6203410620</td><td class="code-cell">6204433020</td><td class="code-cell">6205202056</td><td class="code-cell">6211329015</td></tr>
+<tr><td class="code-cell">6203410320</td><td class="code-cell">6204423060</td><td class="code-cell">6205202044</td><td class="code-cell">6211325030</td></tr>
+<tr><td class="code-cell">6203410120</td><td class="code-cell">6204423040</td><td class="code-cell">6205202041</td><td class="code-cell">6211325025</td></tr>
+<tr><td class="code-cell">6203392020</td><td class="code-cell">6204423020</td><td class="code-cell">6205202031</td><td class="code-cell">6211325015</td></tr>
+<tr><td class="code-cell">6203332020</td><td class="code-cell">6204412020</td><td class="code-cell">6205202021</td><td class="code-cell">6211128020</td></tr>
+<tr><td class="code-cell">6203331060</td><td class="code-cell">6204393020</td><td class="code-cell">6204692860</td><td class="code-cell">6211121020</td></tr>
+<tr><td class="code-cell">6203331050</td><td class="code-cell">6204392020</td><td class="code-cell">6204692850</td><td class="code-cell">6211118020</td></tr>
+<tr><td class="code-cell">6203322050</td><td class="code-cell">6204335020</td><td class="code-cell">6204692830</td><td class="code-cell">6211111020</td></tr>
+<tr><td class="code-cell">6203322020</td><td class="code-cell">6204334020</td><td class="code-cell">6204692820</td><td class="code-cell">6209909000</td></tr>
+<tr><td class="code-cell">6203122020</td><td class="code-cell">6204322040</td><td class="code-cell">6204692220</td><td class="code-cell">6209905000</td></tr>
+<tr><td class="code-cell">6202407521</td><td class="code-cell">6204322020</td><td class="code-cell">6204691550</td><td class="code-cell">6209903040</td></tr>
+<tr><td class="code-cell">6202406521</td><td class="code-cell">6204312020</td><td class="code-cell">6204691525</td><td class="code-cell">6209903030</td></tr>
+<tr><td class="code-cell">6202405021</td><td class="code-cell">6204311020</td><td class="code-cell">6204690360</td><td class="code-cell">6209903020</td></tr>
+<tr><td class="code-cell">6202404021</td><td class="code-cell">6204132020</td><td class="code-cell">6204690350</td><td class="code-cell">6209903015</td></tr>
+<tr><td class="code-cell">6202402030</td><td class="code-cell">6203495060</td><td class="code-cell">6204690330</td><td class="code-cell">6209903010</td></tr>
+<tr><td class="code-cell">6202402010</td><td class="code-cell">6203495050</td><td class="code-cell">6204690320</td><td class="code-cell">6209902000</td></tr>
+<tr><td class="code-cell">6202401520</td><td class="code-cell">6203495030</td><td class="code-cell">6204690220</td><td class="code-cell">6209901000</td></tr>
+<tr><td class="code-cell">6202308071</td><td class="code-cell">6203495020</td><td class="code-cell">6204690150</td><td class="code-cell">6209900500</td></tr>
+<tr><td class="code-cell">6202308031</td><td class="code-cell">6203492590</td><td class="code-cell">6204690125</td><td class="code-cell">6209303040</td></tr>
+<tr><td class="code-cell">6202305031</td><td class="code-cell">6203492525</td><td class="code-cell">6204639035</td><td class="code-cell">6209303020</td></tr>
+<tr><td class="code-cell">6203413020</td><td class="code-cell">6204434040</td><td class="code-cell">6205202071</td><td class="code-cell">6211329030</td></tr>
+<tr><td class="code-cell">6203422525</td><td class="code-cell">6204611520</td><td class="code-cell">6206303031</td><td class="code-cell">6505001515</td></tr>
+<tr><td class="code-cell">6203420525</td><td class="code-cell">6204443020</td><td class="code-cell">6205301520</td><td class="code-cell">6211335017</td></tr>
+<tr><td class="code-cell">6203424561</td><td class="code-cell">6204621551</td><td class="code-cell">6207291000</td><td class="code-cell">6117102030</td></tr>
+<tr><td class="code-cell">6203424556</td><td class="code-cell">6204621546</td><td class="code-cell">6207210040</td><td class="code-cell">6208210030</td></tr>
+<tr><td class="code-cell">6203424546</td><td class="code-cell">6204621541</td><td class="code-cell">6207210020</td><td class="code-cell">6209203000</td></tr>
+<tr><td class="code-cell">6203424541</td><td class="code-cell">6204621536</td><td class="code-cell">6206403050</td><td class="code-cell">6505008045</td></tr>
+<tr><td class="code-cell">6203424536</td><td class="code-cell">6204621531</td><td class="code-cell">6206403040</td><td class="code-cell">6505007030</td></tr>
+<tr><td class="code-cell">6203424531</td><td class="code-cell">6204621526</td><td class="code-cell">6206403025</td><td class="code-cell">6505006030</td></tr>
+<tr><td class="code-cell">6203424526</td><td class="code-cell">6204620550</td><td class="code-cell">6206403020</td><td class="code-cell">6505005030</td></tr>
+<tr><td class="code-cell">6203424521</td><td class="code-cell">6204620525</td><td class="code-cell">6206402520</td><td class="code-cell">6505004030</td></tr>
+<tr><td class="code-cell">6203422590</td><td class="code-cell">6204618020</td><td class="code-cell">6206303061</td><td class="code-cell">6505003030</td></tr>
+<tr><td class="code-cell">6203422550</td><td class="code-cell">6204616020</td><td class="code-cell">6206303051</td><td class="code-cell">6505002030</td></tr>
+<tr><td class="code-cell">6202302060</td><td class="code-cell">6203490560</td><td class="code-cell">6204639030</td><td class="code-cell">6209303010</td></tr>
+<tr><td class="code-cell">6203420761</td><td class="code-cell">6204610520</td><td class="code-cell">6206303021</td><td class="code-cell">6214400000</td></tr>
+<tr><td class="code-cell">6203420756</td><td class="code-cell">6204593020</td><td class="code-cell">6206203020</td><td class="code-cell">6214101000</td></tr>
+<tr><td class="code-cell">6203420746</td><td class="code-cell">6204592020</td><td class="code-cell">6206202020</td><td class="code-cell">6211431020</td></tr>
+<tr><td class="code-cell">6203420741</td><td class="code-cell">6204533020</td><td class="code-cell">6205900720</td><td class="code-cell">6211430520</td></tr>
+<tr><td class="code-cell">6203420736</td><td class="code-cell">6204532020</td><td class="code-cell">6205302080</td><td class="code-cell">6211421020</td></tr>
+<tr><td class="code-cell">6203420731</td><td class="code-cell">6204522080</td><td class="code-cell">6205302075</td><td class="code-cell">6211420520</td></tr>
+<tr><td class="code-cell">6203420726</td><td class="code-cell">6204522040</td><td class="code-cell">6205302060</td><td class="code-cell">6211339025</td></tr>
+<tr><td class="code-cell">6203420721</td><td class="code-cell">6204522020</td><td class="code-cell">6205302055</td><td class="code-cell">6211339017</td></tr>
+<tr><td class="code-cell">6203420590</td><td class="code-cell">6204510020</td><td class="code-cell">6205302040</td><td class="code-cell">6211339015</td></tr>
+<tr><td class="code-cell">6203420550</td><td class="code-cell">6204444020</td><td class="code-cell">6205302020</td><td class="code-cell">6211335025</td></tr>
+<tr><td class="code-cell">6203416020</td><td class="code-cell">6204443020</td><td class="code-cell">6205202076</td><td class="code-cell">6211335015</td></tr>
+<tr><td class="code-cell">6202302035</td><td class="code-cell">6203490550</td><td class="code-cell">6204639025</td><td class="code-cell">6209302000</td></tr>
+<tr><td class="code-cell">6202305071</td><td class="code-cell">6203492550</td><td class="code-cell">6204639040</td><td class="code-cell">6209303030</td></tr>
+<tr><td class="code-cell">6202204021</td><td class="code-cell">6203490520</td><td class="code-cell">6204636050</td><td class="code-cell">6209205050</td></tr>
+<tr><td class="code-cell">6104622016</td><td class="code-cell">6108320015</td><td class="code-cell">6111203000</td><td class="code-cell">6112410040</td></tr>
+<tr><td class="code-cell">6104621030</td><td class="code-cell">6108310020</td><td class="code-cell">6111202000</td><td class="code-cell">6112410020</td></tr>
+<tr><td class="code-cell">6104591060</td><td class="code-cell">6108110020</td><td class="code-cell">6111201000</td><td class="code-cell">6112310020</td></tr>
+<tr><td class="code-cell">6104532020</td><td class="code-cell">6107995013</td><td class="code-cell">6110303044</td><td class="code-cell">6111909000</td></tr>
+<tr><td class="code-cell">6104520020</td><td class="code-cell">6107991090</td><td class="code-cell">6110303025</td><td class="code-cell">6111907000</td></tr>
+<tr><td class="code-cell">6104442020</td><td class="code-cell">6107991030</td><td class="code-cell">6110303015</td><td class="code-cell">6111905070</td></tr>
+<tr><td class="code-cell">6104432020</td><td class="code-cell">6107910090</td><td class="code-cell">6110303005</td><td class="code-cell">6111905050</td></tr>
+<tr><td class="code-cell">6104431020</td><td class="code-cell">6107910030</td><td class="code-cell">6110202049</td><td class="code-cell">6111905030</td></tr>
+<tr><td class="code-cell">6104420020</td><td class="code-cell">6107220025</td><td class="code-cell">6110202044</td><td class="code-cell">6111905020</td></tr>
+<tr><td class="code-cell">6104410020</td><td class="code-cell">6107220015</td><td class="code-cell">6110202025</td><td class="code-cell">6111905010</td></tr>
+<tr><td class="code-cell">6103432025</td><td class="code-cell">6107210020</td><td class="code-cell">6110202015</td><td class="code-cell">6111904000</td></tr>
+<tr><td class="code-cell">6104622021</td><td class="code-cell">6108320025</td><td class="code-cell">6111204000</td><td class="code-cell">6114200035</td></tr>
+<tr><td class="code-cell">6202302020</td><td class="code-cell">6203490530</td><td class="code-cell">6204637020</td><td class="code-cell">6209301000</td></tr>
+<tr><td class="code-cell">6103431540</td><td class="code-cell">6106202020</td><td class="code-cell">6110190025</td><td class="code-cell">6111901000</td></tr>
+<tr><td class="code-cell">6103431535</td><td class="code-cell">6106201020</td><td class="code-cell">6110122040</td><td class="code-cell">6111900530</td></tr>
+<tr><td class="code-cell">6103422015</td><td class="code-cell">6106100030</td><td class="code-cell">6110122020</td><td class="code-cell">6111900510</td></tr>
+<tr><td class="code-cell">6103421070</td><td class="code-cell">6106100020</td><td class="code-cell">6110110040</td><td class="code-cell">6111305070</td></tr>
+<tr><td class="code-cell">6103421065</td><td class="code-cell">6105202030</td><td class="code-cell">6110110025</td><td class="code-cell">6111305050</td></tr>
+<tr><td class="code-cell">6103421040</td><td class="code-cell">6105202020</td><td class="code-cell">6109901070</td><td class="code-cell">6111305030</td></tr>
+<tr><td class="code-cell">6103421035</td><td class="code-cell">6105100030</td><td class="code-cell">6109901060</td><td class="code-cell">6111305020</td></tr>
+<tr><td class="code-cell">6102302020</td><td class="code-cell">6105100020</td><td class="code-cell">6109901025</td><td class="code-cell">6111305015</td></tr>
+<tr><td class="code-cell">6102200020</td><td class="code-cell">6104632060</td><td class="code-cell">6109901009</td><td class="code-cell">6111305010</td></tr>
+<tr><td class="code-cell">6101302020</td><td class="code-cell">6104632050</td><td class="code-cell">6109100065</td><td class="code-cell">6111304000</td></tr>
+<tr><td class="code-cell">6101200020</td><td class="code-cell">6104632028</td><td class="code-cell">6109100045</td><td class="code-cell">6111303000</td></tr>
+<tr><td class="code-cell">6103431565</td><td class="code-cell">6106202030</td><td class="code-cell">6110190040</td><td class="code-cell">6111902000</td></tr>
+<tr><td class="code-cell">6104622026</td><td class="code-cell">6108394000</td><td class="code-cell">6111205000</td><td class="code-cell">6114200044</td></tr>
+<tr><td class="code-cell">6103431570</td><td class="code-cell">6106901020</td><td class="code-cell">6110202005</td><td class="code-cell">6111903000</td></tr>
+<tr><td class="code-cell">6104622050</td><td class="code-cell">6108910040</td><td class="code-cell">6111206020</td><td class="code-cell">6114303020</td></tr>
+<tr><td class="code-cell">6104622028</td><td class="code-cell">6108910025</td><td class="code-cell">6111206010</td><td class="code-cell">6114200046</td></tr>
+<tr><td class="code-cell">6201407521</td><td class="code-cell">6203490125</td><td class="code-cell">6204631135</td><td class="code-cell">6209205030</td></tr>
+<tr><td class="code-cell">6202201120</td><td class="code-cell">6203490150</td><td class="code-cell">6204631140</td><td class="code-cell">6209205035</td></tr>
+<tr><td class="code-cell">6201404021</td><td class="code-cell">6203439020</td><td class="code-cell">6204630820</td><td class="code-cell">6209201000</td></tr>
+<tr><td class="code-cell">6202202921</td><td class="code-cell">6203490190</td><td class="code-cell">6204636025</td><td class="code-cell">6209205045</td></tr>
+<tr><td class="code-cell">6201402040</td><td class="code-cell">6203439015</td><td class="code-cell">6204630350</td><td class="code-cell">6208995010</td></tr>
+<tr><td class="code-cell">6201402020</td><td class="code-cell">6203437020</td><td class="code-cell">6204630325</td><td class="code-cell">6208993010</td></tr>
+<tr><td class="code-cell">6201401520</td><td class="code-cell">6203436090</td><td class="code-cell">6204628066</td><td class="code-cell">6208920040</td></tr>
+<tr><td class="code-cell">6201308061</td><td class="code-cell">6203436090</td><td class="code-cell">6204628061</td><td class="code-cell">6208920020</td></tr>
+<tr><td class="code-cell">6201308041</td><td class="code-cell">6203436050</td><td class="code-cell">6204628051</td><td class="code-cell">6208913020</td></tr>
+<tr><td class="code-cell">6201405021</td><td class="code-cell">6203439035</td><td class="code-cell">6204631125</td><td class="code-cell">6209202000</td></tr>
+<tr><td class="code-cell">6201305041</td><td class="code-cell">6203431340</td><td class="code-cell">6204628041</td><td class="code-cell">6208291000</td></tr>
+<tr><td class="code-cell">6201305061</td><td class="code-cell">6203436025</td><td class="code-cell">6204628046</td><td class="code-cell">6208911020</td></tr>
+<tr><td class="code-cell">6201302035</td><td class="code-cell">6203431320</td><td class="code-cell">6204628031</td><td class="code-cell">6208210010</td></tr>
+<tr><td class="code-cell">6201302020</td><td class="code-cell">6203431315</td><td class="code-cell">6204628026</td><td class="code-cell">6207998510</td></tr>
+<tr><td class="code-cell">6201204021</td><td class="code-cell">6203430920</td><td class="code-cell">6204626050</td><td class="code-cell">6207997020</td></tr>
+<tr><td class="code-cell">6201204021</td><td class="code-cell">6203430590</td><td class="code-cell">6204626025</td><td class="code-cell">6207997010</td></tr>
+<tr><td class="code-cell">6201202921</td><td class="code-cell">6203430550</td><td class="code-cell">6204621566</td><td class="code-cell">6207913010</td></tr>
+<tr><td class="code-cell">6201201120</td><td class="code-cell">6203430525</td><td class="code-cell">6204621561</td><td class="code-cell">6207911000</td></tr>
+<tr><td class="code-cell">6104632026</td><td class="code-cell">6109100023</td><td class="code-cell">6111302000</td><td class="code-cell">6117104000</td></tr>
+<tr><td class="code-cell">6104632021</td><td class="code-cell">6109100014</td><td class="code-cell">6111301000</td><td class="code-cell">6204628036</td></tr>
+<tr><td class="code-cell">6104632016</td><td class="code-cell">6108995015</td><td class="code-cell">6111206070</td><td class="code-cell">6204631130</td></tr>
+<tr><td class="code-cell">6104631030</td><td class="code-cell">6108920040</td><td class="code-cell">6111206050</td><td class="code-cell">6203431335</td></tr>
+<tr><td class="code-cell">6104622060</td><td class="code-cell">6108920025</td><td class="code-cell">6111206030</td><td class="code-cell">6203439040</td></tr>
+<tr><td class="code-cell">6201302060</td><td class="code-cell">6201406521</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="category" id="cat11">
+      <h2>石膏ボード（ドライウォール）<span class="en">（Drywall）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 68</span>
+        <span class="count">コード数: 1件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">6809110010</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="category" id="cat12">
+      <h2>花火<span class="en">（Fireworks）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 36</span>
+        <span class="count">コード数: 2件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">3604109010</td><td class="code-cell">3604109050</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="category" id="cat13">
+      <h2>安全ゲート・囲い（ベビーゲート等）<span class="en">（Gates and Enclosures）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 39, 44, 73</span>
+        <span class="count">コード数: 4件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">3924905610</td><td class="code-cell">4421919870</td><td class="code-cell">4421999870</td><td class="code-cell">7323999040</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="category" id="cat14">
+      <h2>模造ジュエリー（アクセサリー）<span class="en">（Imitation Jewelry）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 71</span>
+        <span class="count">コード数: 11件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">7117906000</td><td class="code-cell">7117907500</td><td class="code-cell">7117909000</td><td class="code-cell">7117196000</td></tr>
+<tr><td class="code-cell">7117199000</td><td class="code-cell">7117901000</td><td class="code-cell">7117904500</td><td class="code-cell">7117905500</td></tr>
+<tr><td class="code-cell">7117190500</td><td class="code-cell">7117191500</td><td class="code-cell">7117192000</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="category" id="cat15">
+      <h2>乳児用睡眠製品<span class="en">（Infant Sleep Products）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 94</span>
+        <span class="count">コード数: 8件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">9404909622</td><td class="code-cell">9404909623</td><td class="code-cell">9404909636</td><td class="code-cell">9404909670</td></tr>
+<tr><td class="code-cell">9404901090</td><td class="code-cell">9404902090</td><td class="code-cell">9404908100</td><td class="code-cell">9404909605</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="category" id="cat16">
+      <h2>芝刈り機<span class="en">（Lawn Mowers）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 84</span>
+        <span class="count">コード数: 3件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">8433110010</td><td class="code-cell">8433110050</td><td class="code-cell">8433110060</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="category" id="cat17">
+      <h2>ブックマッチ（マッチ）<span class="en">（Matchbooks）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 36</span>
+        <span class="count">コード数: 2件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">3605000030</td><td class="code-cell">3605000060</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="category" id="cat18">
+      <h2>マットレス<span class="en">（Mattresses）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 39, 63, 94</span>
+        <span class="count">コード数: 13件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">3926907500</td><td class="code-cell">3926907700</td><td class="code-cell">6306404100</td><td class="code-cell">6306404900</td></tr>
+<tr><td class="code-cell">9404210010</td><td class="code-cell">9404210013</td><td class="code-cell">9404210095</td><td class="code-cell">9404291005</td></tr>
+<tr><td class="code-cell">9404291013</td><td class="code-cell">9404291095</td><td class="code-cell">9404299085</td><td class="code-cell">9404299087</td></tr>
+<tr><td class="code-cell">9404299095</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="category" id="cat19">
+      <h2>その他の子供用家具<span class="en">（Other Children's Furniture）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 94</span>
+        <span class="count">コード数: 18件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">9403830002</td><td class="code-cell">9403896003</td><td class="code-cell">9403509042</td><td class="code-cell">9403509041</td></tr>
+<tr><td class="code-cell">9403708003</td><td class="code-cell">9403820001</td><td class="code-cell">9403820002</td><td class="code-cell">9403830001</td></tr>
+<tr><td class="code-cell">9403704002</td><td class="code-cell">9403704003</td><td class="code-cell">9403708001</td><td class="code-cell">9403708002</td></tr>
+<tr><td class="code-cell">9403509045</td><td class="code-cell">9403509080</td><td class="code-cell">9403608010</td><td class="code-cell">9403704001</td></tr>
+<tr><td class="code-cell">9403200016</td><td class="code-cell">9403200017</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="category" id="cat20">
+      <h2>おしゃぶり<span class="en">（Pacifiers）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 39</span>
+        <span class="count">コード数: 1件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">3926901600</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="category" id="cat21">
+      <h2>毒物防止包装（チャイルドレジスタント包装）<span class="en">（Poison Prevention Packaging）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 24, 36</span>
+        <span class="count">コード数: 6件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">2404120510</td></tr>
+<tr><td class="code-cell">2404120590</td></tr>
+<tr><td class="code-cell">2404121010</td></tr>
+<tr><td class="code-cell">2404121090</td><td class="code-cell">2404129000</td><td class="code-cell">3606100000</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="category" id="cat22">
+      <h2>靴<span class="en">（Shoes）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 64</span>
+        <span class="count">コード数: 9件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">6404193790</td><td class="code-cell">6405203070</td><td class="code-cell">6405209070</td><td class="code-cell">6405209080</td></tr>
+<tr><td class="code-cell">6405909030</td><td class="code-cell">6402992790</td><td class="code-cell">6402993173</td><td class="code-cell">6403916090</td></tr>
+<tr><td class="code-cell">6402914063</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="category" id="cat23">
+      <h2>玩具<span class="en">（Toys）</span></h2>
+      <div class="meta">
+        <span class="chapter">HTS 類（章）: 32, 34, 85, 95</span>
+        <span class="count">コード数: 13件</span>
+      </div>
+      <div class="table-wrap">
+        <table class="code-table">
+          <tbody>
+<tr><td class="code-cell">3213100000</td><td class="code-cell">3213900000</td><td class="code-cell">3407002000</td><td class="code-cell">8543709301</td></tr>
+<tr><td class="code-cell">9503000090</td><td class="code-cell">9504906000</td><td class="code-cell">9505906000</td><td class="code-cell">9506290080</td></tr>
+<tr><td class="code-cell">9506628060</td><td class="code-cell">9503000013</td><td class="code-cell">9503000071</td><td class="code-cell">9503000073</td></tr>
+<tr><td class="code-cell">9503000011</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+</main>
+
+<footer>
+  <p>原本: CPSC-Guidance-and-HTS-List-for-Filing-of-Electronic-Certificates-040826-V5.pdf を和訳。HTS コードは原本のまま。訳は参考用であり、正式な判断は原本・CPSC 公式情報を参照のこと。</p>
+  <a class="back-to-top" href="#top">ページ上部に戻る ↑</a>
+</footer>
+
+</body>
+</html>
